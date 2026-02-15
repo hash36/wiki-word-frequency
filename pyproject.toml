@@ -1,0 +1,29 @@
+[project]
+name = "wordfreq-api"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "Django",
+  "djangorestframework",
+  "uritemplate",
+]
+
+[tool.uv]
+# Use the existing in-repo virtual environment
+managed = true
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+indent-style = "space"
+quote-style = "double"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.1",
+]
